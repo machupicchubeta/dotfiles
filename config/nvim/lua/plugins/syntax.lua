@@ -1,57 +1,97 @@
 return {
   {
     'nvim-treesitter/nvim-treesitter',
+    lazy = false,
+    branch = 'main',
     build = ':TSUpdate',
-    opts = {
-      ensure_installed = {
+    config = function()
+      local treesitter = require('nvim-treesitter')
+      treesitter.setup({
+        install_dir = vim.fn.stdpath('data') .. '/site'
+      })
+      treesitter.install({
+        'astro',
+        'awk',
         'bash',
+        'c',
         'c_sharp',
+        'cmake',
+        'cpp',
         'css',
+        'csv',
+        'dart',
+        'diff',
         'dockerfile',
+        'edigtorconfig',
+        'git_config',
+        'git_rebase',
         'gitattributes',
+        'gitcommit',
         'gitignore',
-        'glimmer',
+        'go',
+        'gpg',
         'graphql',
+        'hcl',
         'html',
+        'http',
+        'hurl',
+        'ini',
+        'java',
         'javascript',
+        'jq',
         'json',
+        'kotlin',
         'lua',
         'make',
         'markdown',
         'markdown_inline',
+        'mermaid',
+        'nginx',
+        'nix',
+        'passwd',
+        'pem',
+        'perl',
+        'php',
+        'printf',
+        'properties',
         'proto',
         'python',
+        'query',
+        'readline',
         'regex',
+        'requirements',
         'ruby',
         'rust',
         'scss',
-        'sparql',
         'sql',
+        'ssh_config',
         'svelte',
+        'terraform',
         'toml',
-        'turtle',
+        'tsv',
+        'tsx',
         'typescript',
         'vim',
         'vue',
-        'yaml'
-      },
-      sync_install = false,
-      highlight = {
-        enable = true
-      },
-      indent = {
-        enable = false
-      },
-      matchup = {
-        enable = true
-      },
-      endwise = {
-        enable = true
-      },
-      autotag = {
-        enable = true
-      }
-    }
+        'xml',
+        'yaml',
+        'zsh'
+      })
+      vim.api.nvim_create_autocmd("FileType", {
+        callback = function(ev)
+          local lang = vim.treesitter.language.get_lang(vim.bo[ev.buf].filetype)
+          if not lang then
+            return
+          end
+          local ok, parser = pcall(vim.treesitter.get_parser, ev.buf, lang)
+          if not ok or not parser then
+            return
+          end
+          vim.treesitter.start(ev.buf)
+          vim.bo[ev.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+        end,
+      })
+    end,
   },
   {
     'm-demare/hlargs.nvim',

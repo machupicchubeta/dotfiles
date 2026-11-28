@@ -33,25 +33,6 @@ return {
     end
   },
   {
-    'RRethy/nvim-treesitter-textsubjects',
-    lazy = true,
-    opts = {},
-    config = function()
-      require('nvim-treesitter.configs').setup({
-        textsubjects = {
-          enable = true,
-          prev_selection = ',',
-          keymaps = {
-            ['.'] = 'textsubjects-smart',
-            [';'] = 'textsubjects-container-outer',
-            ['i;'] = 'textsubjects-container-inner'
-          }
-        }
-      })
-    end,
-    event = 'VeryLazy'
-  },
-  {
     'gbprod/substitute.nvim',
     lazy = true,
     init = function()

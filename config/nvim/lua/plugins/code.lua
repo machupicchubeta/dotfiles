@@ -9,13 +9,6 @@ return {
   {
     'RRethy/nvim-treesitter-endwise',
     lazy = true,
-    config = function()
-      require('nvim-treesitter.configs').setup({
-        endwise = {
-          enable = true
-        }
-      })
-    end,
     event = 'VeryLazy'
   },
   {
