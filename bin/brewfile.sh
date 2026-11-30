@@ -223,7 +223,19 @@ brew install swiftformat
 brew install swiftlint
 
 # Language Servers
+brew install bash-language-server
+brew install biome
+# brew install gopls # This is installed in setup_go.sh.
+brew install lua-language-server
+brew install python-lsp-server
+# brew install ruby-lsp # This is installed in setup_ruby.sh.
+# brew install rust-analyzer # This is installed in setup_rust.sh.
+brew install taplo
 brew install terraform-ls
+brew install typescript-language-server
+brew install vscode-langservers-extracted
+brew install vue-language-server
+brew install yaml-language-server
 
 # Command-line tools
 brew install Code-Hex/tap/neo-cowsay
