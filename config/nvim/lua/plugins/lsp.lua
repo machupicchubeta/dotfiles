@@ -9,6 +9,7 @@ return {
         'bashls',
         'biome',
         'cssls',
+        'docker_language_server',
         'eslint',
         'gopls',
         'html',

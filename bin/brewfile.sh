@@ -226,6 +226,7 @@ brew install swiftlint
 brew install actions-languageserver
 brew install bash-language-server
 brew install biome
+brew install docker-language-server
 # brew install gopls # This is installed in setup_go.sh.
 brew install lua-language-server
 brew install python-lsp-server
