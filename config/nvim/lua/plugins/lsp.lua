@@ -5,6 +5,7 @@ return {
     lazy = true,
     config = function()
       vim.lsp.enable({
+        'actionsls',
         'bashls',
         'biome',
         'cssls',

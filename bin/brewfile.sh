@@ -223,6 +223,7 @@ brew install swiftformat
 brew install swiftlint
 
 # Language Servers
+brew install actions-languageserver
 brew install bash-language-server
 brew install biome
 # brew install gopls # This is installed in setup_go.sh.
