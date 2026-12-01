@@ -7,6 +7,7 @@ mise use --global ruby@latest
 mise prune --yes ruby
 mise reshim
 
+mise exec -- gem install debug
 mise exec -- gem install fastri
 mise exec -- gem install gem-browse
 mise exec -- gem install gem-ctags
