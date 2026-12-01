@@ -28,6 +28,13 @@ return {
     event = 'VeryLazy'
   },
   {
+    'rachartier/tiny-inline-diagnostic.nvim',
+    cond = (not vim.g.vscode),
+    lazy = true,
+    opts = {},
+    event = 'VeryLazy'
+  },
+  {
     'j-hui/fidget.nvim',
     cond = (not vim.g.vscode),
     lazy = true,
