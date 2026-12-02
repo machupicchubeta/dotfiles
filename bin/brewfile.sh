@@ -28,6 +28,7 @@ brew trust --command buo/cask-upgrade/cu
 # Libraries that used in Ruby or so, or used to build from source code
 ## This paragraph is arranged in the order in which they need to be installed.
 brew install openssl@3
+brew install openssl@4
 brew install readline
 brew install m4
 brew install autoconf
@@ -134,7 +135,7 @@ brew install libiconv
 
 # Libraries that used in Python or so, or used to build from source code
 ## This paragraph is arranged in the order in which they need to be installed.
-# brew install openssl@3 # This is installed in a library paragraph.
+# brew install openssl@4 # This is installed in a library paragraph.
 # brew install readline # This is installed in a library paragraph.
 # brew install sqlite # This is installed in a library paragraph.
 brew install xz
