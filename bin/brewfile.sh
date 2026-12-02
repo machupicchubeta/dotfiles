@@ -374,7 +374,7 @@ brew install --cask cmux
 brew install --cask codex
 brew install --cask copilot-cli
 brew install --cask coscreen
-brew install --cask cursor
+brew install --cask grok-build-app
 brew install --cask cyberduck
 brew install --cask dash
 brew install --cask deepl
