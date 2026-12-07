@@ -374,7 +374,6 @@ brew install --cask cmux
 brew install --cask codex
 brew install --cask copilot-cli
 brew install --cask coscreen
-brew install --cask grok-build-app
 brew install --cask cyberduck
 brew install --cask dash
 brew install --cask deepl
@@ -398,6 +397,7 @@ brew install --cask github-copilot-for-xcode
 brew install --cask google-chrome
 brew install --cask google-chrome@canary
 brew install --cask google-drive
+brew install --cask grok-build-app
 brew install --cask gyazo
 brew install --cask iterm2
 brew install --cask karabiner-elements
