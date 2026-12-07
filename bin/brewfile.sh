@@ -416,6 +416,7 @@ brew install --cask postman
 brew install --cask raindropio
 brew install --cask raycast
 brew install --cask rectangle
+brew install --cask rex-app
 brew install --cask session-manager-plugin
 brew install --cask slack
 brew install --cask spotify
