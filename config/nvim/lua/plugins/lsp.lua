@@ -18,8 +18,8 @@ return {
         'pylsp',
         'ruby_lsp',
         'rust_analyzer',
-        'taplo',
         'terraformls',
+        'tombi',
         'tsc',
         'vue_ls',
         'yamlls'
