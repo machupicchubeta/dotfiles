@@ -79,6 +79,9 @@ return {
       })
       vim.api.nvim_create_autocmd("FileType", {
         callback = function(ev)
+          if vim.bo[ev.buf].filetype == "gitcommit" then
+            return
+          end
           local lang = vim.treesitter.language.get_lang(vim.bo[ev.buf].filetype)
           if not lang then
             return
