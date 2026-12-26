@@ -22,7 +22,7 @@ return {
         'dart',
         'diff',
         'dockerfile',
-        'edigtorconfig',
+        'editorconfig',
         'git_config',
         'git_rebase',
         'gitattributes',
