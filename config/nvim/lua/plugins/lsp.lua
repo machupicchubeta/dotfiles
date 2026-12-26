@@ -20,7 +20,7 @@ return {
         'rust_analyzer',
         'taplo',
         'terraformls',
-        'ts_ls',
+        'tsc',
         'vue_ls',
         'yamlls'
       })
