@@ -9,6 +9,7 @@ font-family = Cascadia Code
 font-family = Moralerspace Radon HWJPDOC
 font-size = 16
 font-style = Regular
+macos-option-as-alt = true
 macos-titlebar-style = tabs
 theme = tokyonight
 window-height = 35
