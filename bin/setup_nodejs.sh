@@ -10,4 +10,5 @@ mise prune --yes node
 mise reshim
 
 mise exec -- npm install --global neovim
+mise exec -- npm install --global typescript
 mise exec -- npm update --global

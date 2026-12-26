@@ -117,6 +117,7 @@ brew install go
 brew install ocaml
 brew install perl
 # brew install python@3 # This is installed in a library paragraph.
+brew install typescript
 
 brew install golang-migrate
 brew install gradle
@@ -235,7 +236,6 @@ brew install python-lsp-server
 # brew install rust-analyzer # This is installed in setup_rust.sh.
 brew install taplo
 brew install terraform-ls
-brew install typescript-language-server
 brew install vscode-langservers-extracted
 brew install vue-language-server
 brew install yaml-language-server
