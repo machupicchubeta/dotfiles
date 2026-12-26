@@ -19,7 +19,7 @@ fi
 '''
 
 [plugins.enhancd]
-github = "b4b4r07/enhancd"
+github = "babarot/enhancd"
 apply = ["source"]
 
 [plugins.zsh-abbr]
