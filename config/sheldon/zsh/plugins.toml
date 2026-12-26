@@ -18,15 +18,6 @@ else
 fi
 '''
 
-[plugins.enhancd]
-github = "babarot/enhancd"
-apply = ["source"]
-
-[plugins.zsh-abbr]
-local = "/opt/homebrew/share/zsh-abbr"
-use = ["zsh-abbr.zsh"]
-apply = ["source"]
-
 [plugins.dotfiles]
 local = "~/.zsh"
 use = ["*.zsh"]
@@ -35,4 +26,13 @@ apply = ["source"]
 [plugins.dotfiles-private]
 local = "~/.zsh.private"
 use = ["*.zsh"]
+apply = ["source"]
+
+[plugins.enhancd]
+github = "babarot/enhancd"
+apply = ["source"]
+
+[plugins.zsh-abbr]
+local = "/opt/homebrew/share/zsh-abbr"
+use = ["zsh-abbr.zsh"]
 apply = ["source"]
